@@ -1,1 +1,1 @@
-see the [challenges](https://github.com/arminakvn/t_api/wiki/Challenges)
+see the [Project scope](), [challenges](https://github.com/arminakvn/t_api/wiki/Challenges), and [twitter api]() pages.
