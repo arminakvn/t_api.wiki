@@ -1,1 +1,1 @@
-see the [Project scope](https://github.com/arminakvn/t_api/wiki/Project-Scope) for general project info, [challenges](https://github.com/arminakvn/t_api/wiki/Challenges) for the methods, and [twitter api]() for code documentation.
+see the [project scope](https://github.com/arminakvn/t_api/wiki/Project-Scope) for general project info, [challenges](https://github.com/arminakvn/t_api/wiki/Challenges) for the methods, and [twitter api](https://github.com/arminakvn/t_api/wiki/Twitter-API) for code documentation.
