@@ -1,1 +1,1 @@
-see the project [challenges]()
+see the [challenges](https://github.com/arminakvn/t_api/wiki/Challenges)
